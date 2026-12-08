@@ -1,0 +1,8 @@
+minimumReleaseAge: 1440
+trustPolicy: no-downgrade
+blockExoticSubdeps: true
+strictDepBuilds: true
+verifyStoreIntegrity: true
+sideEffectsCache: false
+saveExact: false
+allowBuilds: {}
