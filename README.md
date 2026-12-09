@@ -16,10 +16,12 @@ SES is capable of sending reports about email delivery (deliveries, bounces, rej
 
 ## Deploying the function
 
-Lambda requires you to include any npm dependencies your function needs with the bundle. Prepare the zip bundle:
+This service targets Node.js 26.13.1. Select the managed `nodejs26.x` runtime when configuring the Lambda function. AWS manages the patch level of its managed runtime.
+
+Lambda requires you to include any Node.js dependencies your function needs with the bundle. Prepare the zip bundle:
 
 ```sh
-$ npm install --production
+$ pnpm install --prod --frozen-lockfile
 $ zip -r lambda-bundle.zip *
 ```
 
